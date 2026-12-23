@@ -1,9 +1,9 @@
 {
- "versao": "1.5.3",
+ "versao": "1.5.4",
  "trancado": {
-  "arquivo": "pacote-1.5.3.verona",
-  "sha256": "46d258dbb80e2575f5b1bb91b63f906dbca35d0fbaf739faaa0a48d7cab8b213",
+  "arquivo": "pacote-1.5.4.verona",
+  "sha256": "59b75d97f9d4e2a1d85b948504425b79eeea9770676ca12e1132b7fba13c4904",
   "sal": "h0CDG7pWZGNn48i+RDiMFA==",
-  "prova": "pPgicuJ6FaWbQsPIWWPw8Z5cgZwl+XQFfLodVCni4zOA5uKDwce6ndkY1m099DvvBEB+GbMLPYavbO2YJWDINAz93ZIFAClUegfT+mtAVg+dLIN/DlI4rnN1aATLdRkji3qvlHL5Dk2M9hKUIvYQcRO/OxsMQ0ukNdm3m1UUnf1nRWUHyZeuKHbdw0aniKi6XkQJZTrIgs7JnDtghPa6Eyb9hXkasmHGx5Y6Zl70GGWDeRLLp51P8T0dPcjsfDcNXvBm0ryTCTOYf0XE+5NbSu/bMogWUNe/z8NssRzdZhmuyPP15I9UawHj8VfZ8Z+PmnMw3Tb5lCyNITozBXeQMZKBkwXADtbYWRJtFur4hvhHM5qL6qsUE+eGPPoPWkI8mcDrz4ztlI6OCPUr8w5hdVdgb4l2f9UpLVBhtwbk0XJP11ODrlsXnfgvu1mkiuRFWLawrU4fEM6JdQZd8axAQYkdrGmtTJqSrEBWTmLZUOv/izGrnbnX72SJPqpo7uxX9vvW7LR9ZEIE27l3jo1KeKpSBbmHI0evQoOwK1zrkZZd6e0Xq5MP4fYs8M8N7dKX7JD9ZkODQ3gvJc/nduNF2gj0gbQC4e2bc9/8H4rQarSTNCcqDR1n+eW5Nn6o0EtLJ2X/CopTMEdokGRkbtWnq59fDnty9mzLOcws3iqgsBx2TDUVnw=="
+  "prova": "QODq2vgnyPsObYKtZCE6kUJEenva3X2kAZU1kWOhPEmYrxzgx1zpGbAB109F2A3I1rKq77XIqnpV1z/TYOmDPxpEO5WIPoAsPWP/d+GOwAa+j8GbZHQa820d3paiDFFxCxaEQTIHr8jZi4yq4s43xjp08Yfxmuw+IIevy3ECUA51l/MjPvjr4zWVoZTENfIwGv+MQ7ieW4wNsueu5qgo5oV6uJ8CshrmL10aiHNEipaDEYWV3o+jYK5L0pSevveeKp8vDY/pJukG9jy7ty/7XTp8ERtP2Q3mUCLbYdlK2jAbZ0D4Ohuj+nSg/xeFi3wzmFDFN6N8E54vUR5pMnE4CWdAInQ84Gbyedb8+RGdbTutpNhpbzEpxQ0yRWtBIAIOyVlmN+cs1Zi180bLlgKHMdpiPTUh"
  }
 }
